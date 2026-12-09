@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMULASI POc - Bansos Pangkalpinang</title>
+    <style>
+        :root { --primary: #1976d2; --danger: #d32f2f; }
+        body { font-family: Arial, sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; }
+        .warning-banner { background-color: #ffff00; color: #d32f2f; text-align: center; padding: 20px; font-weight: bold; font-size: 18px; border-bottom: 5px solid #d32f2f; text-transform: uppercase; }
+        .header { background-color: var(--primary); color: white; padding: 20px 15px; text-align: center; border-bottom: 5px solid #ffca28; }
+        .logo-container img { height: 80px; margin-bottom: 10px; }
+        .header h1 { margin: 0; font-size: 22px; }
+        .header p { margin: 5px 0 0 0; font-size: 14px; opacity: 0.9; }
+        .container { max-width: 450px; margin: 20px auto; background: white; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); overflow: hidden; }
+        .form-header { background-color: #e3f2fd; padding: 15px; text-align: center; border-bottom: 1px solid #ddd; }
+        .form-header h2 { margin: 0; color: var(--primary); font-size: 18px; }
+        .form-body { padding: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; color: #444; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; font-size: 14px; }
+        button { width: 100%; padding: 15px; background-color: var(--primary); color: white; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; }
+        button:hover { background-color: #1565c0; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #777; background-color: #fafafa; border-top: 1px solid #ddd; }
+        .footer strong { color: var(--danger); }
+    </style>
+</head>
+<body>
+
+    <div class="warning-banner">
+        ⚠️ SIMULASI PHISHING (PROOF OF CONCEPT) ⚠️<br>
+        BY : ROJAS SETIAWAN<br>
+        TIDAK ADA DATA YANG DIKIRIM ATAU DISIMPAN
+    </div>
+
+    <div class="header">
+        <div class="logo-container">
+            <!-- LOGO UDAH MASUK DI SINI -->
+            <img src="https://i.ibb.co.com/5WkY5bv5/Lambang-Pangkalpinang-Cerah.png" alt="Logo Pangkalpinang">
+        </div>
+        <h1>PEMERINTAH KOTA PANGKALPINANG</h1>
+        <p>Dinas Sosial - Program Bantuan Sosial</p>
+    </div>
+
+    <div class="container">
+        <div class="form-header">
+            <h2>Pendaftaran Penerima Bansos Tahap III</h2>
+        </div>
+        <div class="form-body">
+            <form onsubmit="event.preventDefault(); alert('SIMULASI BERHASIL!\n\nDi skenario nyata, data NIK, KK, dan Rekening Anda sudah dicuri oleh penyerang untuk disalahgunakan.');">
+                
+                <div class="form-group">
+                    <label>NIK (Nomor Induk Kependudukan)</label>
+                    <input type="number" placeholder="Masukkan 16 digit NIK" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Nama Lengkap (Sesuai KTP)</label>
+                    <input type="text" placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Nomor Kartu Keluarga (KK)</label>
+                    <input type="number" placeholder="Masukkan 16 digit KK" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Nomor Rekening / E-Wallet</label>
+                    <input type="number" placeholder="Masukkan nomor rekening aktif" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Status Pekerjaan</label>
+                    <select required>
+                        <option value="">-- Pilih Status --</option>
+                        <option value="1">Tidak Bekerja</option>
+                        <option value="2">Buruh Harian Lepas</option>
+                        <option value="3">Petani / Nelayan</option>
+                        <option value="4">Karyawan Swasta</option>
+                    </select>
+                </div>
+
+                <button type="submit">CEK STATUS PENERIMA</button>
+            </form>
+        </div>
+        
+        <div class="footer">
+            <strong>PROOF OF CONCEPT (PoC) BY ROJAS SETIAWAN</strong><br>
+            Halaman ini adalah simulasi untuk melaporkan kerentanan Broken Link Hijacking.<br>
+            Jika ini adalah situs asli, data Anda berisiko dicuri.
+        </div>
+    </div>
+
+</body>
+</html>
